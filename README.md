@@ -31,12 +31,8 @@ The tests cover a normal holiday response and empty or malformed rows. They test
 
 GitHub Actions runs PHP syntax checks and PHPUnit on each push to `main` and on pull requests. Render can deploy this repository with the included Dockerfile. Create a **Web Service** from the GitHub repository, select **Docker**, use branch `main`, and set **Auto-Deploy** to **After CI Checks Pass**. The container listens on Render's `PORT` value.
 
-After creating the service, replace the badge URL above with the real GitHub owner, then add the live HTTPS URL below and push the README change:
-
-```text
-Live app: https://<your-service>.onrender.com
-Health:   https://<your-service>.onrender.com/api/health.php
-```
+Live app: <https://web-lab13-countries-3yl3.onrender.com>
+Health: <https://web-lab13-countries-3yl3.onrender.com/api/health.php>
 
 The health endpoint returns the running commit when Render provides `RENDER_GIT_COMMIT`.
 
