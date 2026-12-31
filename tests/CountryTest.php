@@ -18,7 +18,7 @@ final class CountryTest extends TestCase
         self::assertSame([
             'name' => 'Bosnia and Herzegovina',
             'capital' => 'Sarajevo',
-            'population' => 1,
+            'population' => 3233526,
             'region' => 'Europe',
             'flag' => 'https://example.test/ba.svg',
         ], Country::summarize($raw));

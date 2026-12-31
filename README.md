@@ -44,8 +44,6 @@ The health endpoint returns the running commit when Render provides `RENDER_GIT_
 
 The workflow status for each revision is the deployment gate. To record the red run required by the lab, temporarily change an expected test value, push, and copy that failed Actions run URL here. Restore the expected value and push again; the green run can then deploy the corrected commit.
 
-```text
-Red run (not deployed): <paste failed GitHub Actions run URL>
-```
+Red run (not deployed): [failed CI run](https://github.com/lamija02/web-lab13-countries/actions/runs/52981781659)
 
 Never commit `.env`, API keys, or passwords. This app uses a no-key public API.
