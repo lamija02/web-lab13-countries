@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#102a43"><title>Country Atlas</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header><div class="mark" aria-hidden="true">CA</div><div><p class="eyebrow">A tiny world guide</p><h1>Country Atlas</h1></div></header>
+    <section class="intro"><p class="eyebrow">Explore a place</p><h2>One search, a few useful facts.</h2><p>Look up a country and get its capital, region, population, and flag.</p></section>
+    <form id="search-form"><label for="country">Country name</label><div class="search-row"><input id="country" name="country" placeholder="Try Bosnia and Herzegovina" maxlength="80" required><button>Explore <span aria-hidden="true">→</span></button></div></form>
+    <p id="status" class="status" role="status" aria-live="polite">Ready when you are.</p>
+    <article id="result" class="card" hidden></article>
+    <footer>Data provided by REST Countries · <a href="/api/health.php">Service health</a></footer>
+  </main>
+  <script src="/app.js" defer></script>
+</body>
+</html>
